@@ -17,7 +17,7 @@ Team Members
 Djelouah Serine
 
 
-Naila Bouakline
+Neyla Bouakline
 
 
 Ines Arab
