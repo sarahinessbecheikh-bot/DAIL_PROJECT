@@ -1,5 +1,5 @@
-Member1 : ines-ar 
-Member2 : Ines-cs 
-Member3 : Sarahines
-Mmeber4 : Neyla
-Mmeber5 : Serine 
+Member1 : ines-arab
+Member2 : Ines-siserir
+Member3 : Sarahines-Becheikh 
+Mmeber4 : Neyla-Bouakline 
+Mmeber5 : Serine-Djelouah  
